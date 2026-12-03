@@ -17,7 +17,7 @@ Every requested website update must be published to GitHub Pages after validatio
 - `dist/dashboard-data-modelling.html`: Adult Census Income project, embedded presentation, and full PDF download
 - `dist/pizza-sales-analysis.html`: pizza restaurant sales modelling, monthly revenue and order-timing storytelling, charts, and documented group attribution
 - `dist/pizza-dashboard.html`: interactive workbook dashboard with coordinated filters and question-led insights
-- `dist/kasivo-pos.html`: Kasivo POS design in progress, Product & Stock contribution, interview guides, UI evidence, sitemap, and project roadmap
+- `dist/kasivo-pos.html`: Kasivo POS design in progress, Product & Stock contribution, UI evidence, sitemap, and project roadmap
 - `dist/research-method.html`: AI learning analytics acceptance research, a continuous scrollable presentation reader, and a source-backed project brief
 - `dist/data-information-management.html`: Solaria database design, course context, order/receipt mapping, and verified individual contribution
 - `dist/tableau-sales-performance.html`: retail sales preparation, Tableau dashboard, original report, and presentation
@@ -61,7 +61,7 @@ The Research Method case study uses the paper title, **Student Acceptance of AI-
 
 ## Kasivo — Minor Project in Information Systems
 
-Kasivo is presented directly on the homepage as work in progress for ISYS6899003 (7 September–21 December 2026), followed by the other course project cards. The full case study remains available for all supporting materials. All POS interface designs were created in Figma. Arif’s confirmed contribution is the Product & Stock UI design. Other screens and the sitemap are attributed to the team. The page preserves all supplied design images and includes both original interview templates, with English question guides. Interview completion and dates are reported by the project team; the blank templates are not presented as interview responses. The roadmap extends to January 2027 for finalisation/submission and is distinguished from the course period. Screenshots illustrate proposed features, not a verified deployed POS or AI system.
+Kasivo is presented directly on the homepage as work in progress for ISYS6899003 (7 September–21 December 2026), followed by the other course project cards. The full case study includes the Figma designs, sitemap, and project roadmap. All POS interface designs were created in Figma. Arif’s confirmed contribution is the Product & Stock UI design. Other screens and the sitemap are attributed to the team. Interview completion and dates are reported by the project team. The roadmap extends to January 2027 for finalisation/submission and is distinguished from the course period. Screenshots illustrate proposed features, not a verified deployed POS or AI system.
 
 ## SUMMITRA group signage
 
