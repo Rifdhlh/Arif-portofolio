@@ -36,7 +36,8 @@ body.kasivo-page{margin:0}
 .kasivo-section-heading{max-width:920px;margin-bottom:26px}
 .kasivo-section-heading h2{font-size:clamp(1.65rem,3.1vw,2.3rem);line-height:1.2;margin:14px 0}
 .kasivo-section-heading>p:not(.eyebrow){font-size:15px;line-height:1.85;color:var(--muted);margin:0;max-width:850px}
-.kasivo-prototype{scroll-margin-top:78px}
+.kasivo-prototype,.kasivo-prototype-use-case{scroll-margin-top:78px}
+.kasivo-prototype-use-case h3{font-size:1.3rem;line-height:1.35;margin:0 0 8px}
 .kasivo-prototype-guide{color:var(--muted);font-size:1rem;line-height:1.6;margin:0 0 14px}
 .kasivo-prototype-guide strong{color:var(--ink)}
 .kasivo-prototype-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:16px}
