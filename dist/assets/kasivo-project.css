@@ -70,7 +70,7 @@ body.kasivo-page{margin:0}
 .kasivo-design-group>summary:focus-visible{outline-offset:-4px}
 .kasivo-design-frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:14px;padding:0 14px 14px}
 .kasivo-design-frame{margin:0;min-width:0}
-.kasivo-design-frame>iframe{display:block;width:100%;height:auto;aspect-ratio:var(--design-ratio);border:1px solid var(--line);background:#151914}
+.kasivo-design-frame>img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#151914}
 .kasivo-design-frame figcaption{font-size:.875rem;padding:8px 0 0;line-height:1.4}
 .kasivo-design-frame figcaption a{color:var(--accent);text-underline-offset:4px}
 .kasivo-screen-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
