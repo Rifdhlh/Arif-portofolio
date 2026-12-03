@@ -30,10 +30,6 @@ body.kasivo-page{margin:0}
 .kasivo-facts dd{font-size:14px;font-weight:600;margin:0;overflow-wrap:anywhere}
 .kasivo-course-context{font-size:13px;line-height:1.85;color:var(--muted);max-width:940px;margin:8px 0}
 .kasivo-course-context strong{color:var(--ink);font-weight:600}
-.kasivo-course-proof{margin-top:20px;max-width:760px}
-.kasivo-course-proof>summary{cursor:pointer;color:var(--accent);font-size:12px;font-weight:600;padding:8px 0}
-.kasivo-course-proof .kasivo-document{margin-top:12px}
-.kasivo-page .kasivo-course-proof img{width:min(100%,620px)}
 .kasivo-page .project-brief{margin-top:38px;padding:30px 0;border-top:1px solid var(--line)}
 .kasivo-page .project-brief>.wrap{padding:0}
 .kasivo-section{padding:38px 0;border-top:1px solid var(--line)}
