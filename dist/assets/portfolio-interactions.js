@@ -91,7 +91,14 @@
     progress.style.transform = `scaleX(${maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0})`;
     const offset = (header?.getBoundingClientRect().height || 0) + 35;
     let current = null;
-    links.forEach(item => { if (item.section.getBoundingClientRect().top <= offset) current = item; });
+    let currentTop = -Infinity;
+    links.forEach(item => {
+      const top = item.section.getBoundingClientRect().top;
+      if (top <= offset && top >= currentTop) {
+        current = item;
+        currentTop = top;
+      }
+    });
     links.forEach(item => item === current ? item.link.setAttribute('aria-current', 'location') : item.link.removeAttribute('aria-current'));
   };
   const requestScrollUpdate = () => { if (!frame) frame = requestAnimationFrame(updateScrollState); };
