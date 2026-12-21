@@ -38,8 +38,8 @@
 .current-project-footer>a{font-size:13px;font-weight:600;color:var(--accent);text-decoration:none;text-underline-offset:4px}
 .current-project-footer>a:hover{text-decoration:underline}
 .current-project-footer .current-project-next{color:var(--muted);font-size:12px;font-weight:400}
-.current-project-tool{margin-left:auto;display:inline-flex;align-items:center;gap:10px;color:var(--muted);font-size:12px}
-.current-project-tool>span:first-child{display:inline-flex;align-items:center;justify-content:center;width:35px;height:35px;background:#f2f3ed;border-radius:5px;padding:5px}
+.current-project-tool{margin-left:auto;display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;color:var(--muted);font-size:12px}
+.current-project-tool>span{display:inline-flex;align-items:center;justify-content:center;width:35px;height:35px;background:#f2f3ed;border-radius:5px;padding:5px}
 .current-project-tool img{display:block;width:25px;height:25px;object-fit:contain}
 @media(max-width:1000px){.current-project-intro{gap:30px}.current-project-facts{gap:16px}.current-project h2#current-project-title{font-size:clamp(1.9rem,4vw,2.6rem)}}
 @media(max-width:700px){.current-project{padding-block:50px 34px}.current-project-heading{gap:15px;flex-wrap:wrap;margin-bottom:27px}.current-project-heading .eyebrow{font-size:9px}.current-project-status{font-size:10px}.current-project-intro{grid-template-columns:1fr;gap:30px}.current-project h2#current-project-title{font-size:clamp(2rem,7.2vw,2.7rem)}.current-project-lead{font-size:15px}.current-project-facts{gap:16px 18px}.current-project-facts dd{font-size:12px}.current-project-design h3{font-size:22px}.current-project .current-project-brief{margin-top:30px;padding-top:25px}.current-project-progress{grid-template-columns:1fr;gap:24px}.current-project-footer{gap:17px 22px}.current-project-tool{margin-left:0}.current-project-footer .current-project-next{flex-basis:100%;order:3}}
