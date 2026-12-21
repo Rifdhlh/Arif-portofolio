@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="assets/portfolio-interactions.css">
   <link rel="stylesheet" href="assets/project-brief.css">
   <link rel="stylesheet" href="assets/course-navigation.css">
-  <link rel="stylesheet" href="assets/kasivo-project.css?v=20261204-design-gallery">
+  <link rel="stylesheet" href="assets/kasivo-project.css?v=role-sitemap">
   <script src="assets/portfolio-interactions.js" defer></script>
   <script src="assets/project-gallery.js" defer></script>
   <script src="assets/course-navigation.js" defer></script>
@@ -379,14 +379,50 @@
         </section>
       </section>
 
-      <section class="kasivo-section" data-project-gallery aria-labelledby="sitemap-title">
-        <div class="kasivo-section-heading"><p class="eyebrow">Information Architecture</p><h2 id="sitemap-title">Separate workspaces for staff, owners, and customers.</h2><p>The sitemap defines the proposed private POS area and a public customer area accessible through a QR code or link without signing in.</p></div>
-        <div class="kasivo-access-grid">
-          <article><h3>Private / Cashier</h3><p>Transactions and payments, receipts, order queues, kitchen display, attendance, stock checks, promotions, and cashier closing.</p></article>
-          <article><h3>Private / Owner</h3><p>Dashboard, inventory, sales reports, transaction history, payroll and attendance, cash flow, profit and loss, tax reports, promotions, and settings.</p></article>
-          <article><h3>Public / Customer</h3><p>QRIS payment and payment status, digital receipts, order status or queue information, and current promotions.</p></article>
+      <section class="kasivo-section" aria-labelledby="sitemap-title">
+        <div class="kasivo-section-heading">
+          <p class="eyebrow">Information Architecture</p>
+          <h2 id="sitemap-title">Kasivo POS sitemap</h2>
+          <p>Before sign-in, users can create or recover an account. After sign-in, their role determines which workspace opens.</p>
         </div>
-        <figure class="pg-item kasivo-document"><img src="assets/kasivo/sitemap.png" width="1483" height="1664" alt="Original Kasivo POS AI Integration sitemap dividing private cashier and owner functions from public customer access and listing proposed AI features." loading="lazy" decoding="async"><figcaption><h3>Original Sitemap — POS AI Integration</h3><p>The proposed AI scope includes sales and product insights, inventory and restocking, stock-based promotion recommendations, sales and profit forecasts, and payroll and attendance analysis.</p><a class="pg-open" href="assets/kasivo/sitemap.png" target="_blank" rel="noopener" data-pg-image data-pg-title="Kasivo — Original Sitemap" data-pg-caption="Original Group 1 sitemap. Green represents the proposed private cashier and owner area; blue represents customer access through a QR code or link without login. The diagram documents intended scope rather than completed implementation." data-pg-alt="Kasivo sitemap showing private cashier and owner modules, proposed AI functions, and public customer payment, receipt, order-status, and promotion pages.">Explore Sitemap <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <div class="kasivo-access-grid">
+          <article>
+            <h3>Public access</h3>
+            <ul><li>Onboarding</li><li>Owner login</li><li>Employee login</li><li>Owner registration</li><li>Employee registration</li><li>Password recovery</li></ul>
+          </article>
+          <article>
+            <h3>Private · Owner</h3>
+            <ul>
+              <li>Dashboard</li><li>Transactions / Open cashier</li><li>Product analysis</li><li>Inventory management</li><li>Sales reports</li>
+              <li><details><summary>Payroll &amp; attendance</summary><ul><li>Pay rules</li><li>Payslips</li></ul></details></li>
+              <li><details><summary>Cash flow &amp; profit and loss</summary><ul><li>Overview</li><li>Transactions</li><li>Profit and loss</li><li>Tax reports</li><li>Cash accounts</li><li>Report export</li></ul></details></li>
+              <li>Promotions</li>
+              <li><details><summary>Settings</summary><ul><li>Employee accounts</li><li>Payment methods<ul><li>QRIS</li><li>Bank transfer</li><li>E-wallet</li><li>Debit card</li></ul></li><li>Printer &amp; receipts</li></ul></details></li>
+            </ul>
+          </article>
+          <article>
+            <h3>Private · Employee</h3>
+            <ul><li>Cashier transactions</li><li>Orders &amp; kitchen</li><li>Attendance history</li><li>Today’s promotions</li><li>Stock check (view only)</li></ul>
+          </article>
+        </div>
+        <details class="kasivo-map-details">
+          <summary>Dialogs within pages</summary>
+          <ul>
+            <li><strong>Inventory</strong> — add or edit products, update stock, manage categories, review stock movements and restock lists.</li>
+            <li><strong>Cashier</strong> — payment, confirmation, receipt, transaction history, details and refund.</li>
+            <li><strong>Cash flow</strong> — record, edit or inspect transactions, confirm deletion, view linked transactions, transfer funds, configure tax and preview exports.</li>
+          </ul>
+        </details>
+        <details class="kasivo-map-details">
+          <summary>Prototype scope on Page 11</summary>
+          <ul>
+            <li>Cashier shift closing and cash reconciliation have no screens yet. Signing out ends the user session.</li>
+            <li>Attendance history is available. Clock-in, clock-out, Face ID and manual verification are pending.</li>
+            <li>The promotion form and salary details contain sample data. Promotion publishing and automatic salary payments are pending integration.</li>
+            <li>Customer-facing catalog, QRIS payment, digital receipt and queue tracking are outside the current public area.</li>
+            <li>Cash balance forecasts are shown. Product sales predictions and file downloads still require verification.</li>
+          </ul>
+        </details>
       </section>
 
       <section class="kasivo-section" data-project-gallery aria-labelledby="roadmap-title">
