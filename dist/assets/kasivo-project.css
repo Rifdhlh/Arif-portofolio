@@ -101,3 +101,8 @@ body.kasivo-page{margin:0}
 .kasivo-access-grid li, .kasivo-map-details li { margin-block: .4rem; }
 .kasivo-access-grid summary, .kasivo-map-details summary { cursor: pointer; }
 .kasivo-map-details { margin-block-start: 1rem; }
+.kasivo-diagram-list { margin-block: 1.5rem; }
+.kasivo-diagram { border-bottom: 1px solid var(--line); padding-block: .75rem; }
+.kasivo-diagram summary { cursor: pointer; font-weight: 700; }
+.kasivo-diagram a { display: inline-block; margin-block: .75rem; }
+.kasivo-diagram iframe { display: block; width: 100%; height: clamp(360px, 72vh, 850px); border: 1px solid var(--line); background: white; }
